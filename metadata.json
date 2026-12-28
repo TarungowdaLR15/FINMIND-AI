@@ -1,0 +1,6 @@
+{
+  "name": "FINMIND AI",
+  "description": "AI-powered financial intelligence ecosystem for learning, markets, wealth management, document intelligence, and disciplined investing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

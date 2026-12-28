@@ -1,0 +1,2194 @@
+# FINMIND AI
+# ULTIMATE MASTER BLASTER — COMPLETE PRODUCT DEVELOPMENT SPECIFICATION
+
+## PROJECT MISSION
+
+Build FINMIND AI into a complete, professional, intelligent, premium-quality financial technology ecosystem.
+
+This is not a simple website, dashboard template, frontend prototype, college project, or collection of disconnected pages.
+
+It must be a genuinely functional, full-stack financial intelligence platform with:
+
+- Real frontend-to-backend connectivity.
+- Secure authentication and user management.
+- Persistent database architecture.
+- Verified financial data integrations.
+- Daily automatically updated financial news.
+- Indian and global market intelligence.
+- Personal wealth and portfolio management.
+- Financial education.
+- Human-like conversational AI assistance.
+- AI-powered financial research.
+- Financial document intelligence.
+- Professional investment analytics.
+- Paper trading and strategy backtesting.
+- Premium interactive UI/UX.
+- Security, monitoring, testing, and deployment readiness.
+
+The final application should look and feel like a serious fintech product that can be demonstrated to professional investors, financial institutions, technology companies, and real clients.
+
+Think like a principal software architect and build like an experienced engineering organization.
+
+Do not rush into writing code. Analyze the complete requirements, inspect the project, design the architecture, and implement the application systematically.
+
+---
+
+# 1. PRODUCT IDENTITY
+
+**Product:** FINMIND AI
+
+**Tagline:** Understand Money. Master Markets. Build Intelligence.
+
+**Category:** AI-powered Financial Intelligence Ecosystem.
+
+**Primary market:** India.
+
+**Expansion:** Global markets wherever reliable data and permitted integrations are available.
+
+### Product vision
+
+Create one connected platform where a user can:
+
+1. Learn financial concepts from beginner to advanced level.
+2. Understand what is happening in financial markets every day.
+3. Track Indian and international stocks.
+4. Explore company financial statements and fundamentals.
+5. Manage personal investments and wealth.
+6. Understand financial risks.
+7. Ask an AI assistant financial questions naturally.
+8. Research companies and investment opportunities.
+9. Upload financial reports and understand them.
+10. Practice strategies using simulated paper trading.
+11. Backtest investment strategies.
+12. Build better financial knowledge and decision-making skills.
+
+### Target users
+
+- Complete beginners.
+- College students.
+- Financial literacy learners.
+- Individual investors.
+- Long-term wealth builders.
+- Experienced investors.
+- Financial researchers.
+- Professional market enthusiasts.
+
+### Core product principle
+
+A beginner should never feel lost.
+
+An advanced investor should never feel restricted.
+
+The same underlying financial facts and calculations must be available in both experiences, with different levels of explanation and presentation.
+
+---
+
+# 2. ABSOLUTE NON-NEGOTIABLE REQUIREMENTS
+
+These rules apply to every module, screen, API, database operation, and integration.
+
+## 2.1 Genuine full-stack connectivity
+
+Build a working full-stack application.
+
+The frontend must communicate with actual backend APIs.
+
+The backend must communicate with the actual database and configured external services.
+
+Implement:
+- Real authentication.
+- Authorization.
+- Persistent records.
+- API validation.
+- Database migrations.
+- Error handling.
+- Loading states.
+- Background jobs.
+- Data synchronization.
+- Secure file handling.
+- Logging.
+- Monitoring.
+
+Do not create a frontend that merely resembles a functioning product.
+
+## 2.2 Absolutely no fake production functionality
+
+Never fabricate:
+
+- Stock prices.
+- Market movements.
+- Financial news.
+- Company fundamentals.
+- Financial statements.
+- Portfolio holdings.
+- User transactions.
+- AI research findings.
+- Market signals.
+- Live data.
+- Integration status.
+- Alert triggers.
+- Investment performance.
+
+When a data source is unavailable, show a professional unavailable state.
+
+When a user has no portfolio, show an attractive empty portfolio.
+
+When an API is disconnected, show its actual disconnected status.
+
+When data is delayed, clearly label it as delayed.
+
+When data is historical, clearly label it as historical.
+
+Never display a fabricated value as zero.
+
+Never show a fake success message when a backend operation fails.
+
+Automated testing may use isolated test fixtures. These must never leak into production user experiences.
+
+Paper trading is a legitimate simulated feature, but all virtual balances, orders, holdings, and returns must be explicitly labelled simulated.
+
+## 2.3 No dead functionality
+
+Every visible interactive element must have a defined and implemented action.
+
+This includes:
+- Buttons.
+- Menus.
+- Sidebar links.
+- Dropdowns.
+- Search.
+- Filters.
+- Tabs.
+- Forms.
+- Charts.
+- Modal dialogs.
+- Notifications.
+- Dashboard cards.
+- Settings.
+- Upload controls.
+- Export controls.
+- AI actions.
+
+Never leave a button that does nothing.
+
+Never create a page that contains only placeholder content.
+
+Never make a navigation item lead to an unfinished route.
+
+If a feature is not implemented, do not present it as an available completed feature.
+
+## 2.4 No unresolved integration gaps
+
+Every feature must have a traceable implementation path:
+
+Frontend component → API client → Backend route → Business service → Database or verified external provider → Validated response → Frontend state.
+
+For every user workflow, verify that the complete path works.
+
+Create an integration checklist and maintain it throughout development.
+
+## 2.5 Honest technical limitations
+
+Never pretend that an external provider, AI model, database, WebSocket, or scheduled task is operational without testing it.
+
+If a service requires credentials:
+- Explain the dependency.
+- Create a safe environment variable placeholder.
+- Never invent credentials.
+- Never expose secrets.
+- Show the actual integration status.
+
+Prefer free and open-source services where practical.
+
+Do not make a paid API mandatory without explicit approval.
+
+Do not bypass licensing, access controls, rate limits, or paywalls.
+
+---
+
+# 3. PREMIUM VISUAL IDENTITY AND UI/UX
+
+Create an exceptional visual experience.
+
+The design should combine:
+
+- Premium fintech aesthetics.
+- Institutional financial terminal quality.
+- Modern 3D visual depth.
+- Elegant glassmorphism.
+- Refined data visualizations.
+- Beautiful typography.
+- Smooth micro-interactions.
+- Clear information architecture.
+- Professional responsiveness.
+
+## 3.1 Visual theme
+
+Use a sophisticated dark theme.
+
+Suggested palette:
+
+| Element | Color |
+|---|---|
+| Main background | #080D18 |
+| Surface | #101A2A |
+| Elevated surface | #162338 |
+| Borders | #26364C |
+| Primary cyan | #35BFFF |
+| Secondary blue | #648BFF |
+| Positive | #20C997 |
+| Negative | #FF5968 |
+| Warning | #FFB84D |
+| Primary text | #EDF4FF |
+| Muted text | #91A2B9 |
+
+Use Inter or Geist typography.
+
+Use tabular numerals for financial figures.
+
+Maintain consistent spacing, typography, iconography, and component behavior.
+
+## 3.2 Design quality
+
+Create:
+
+- Sophisticated navigation sidebar.
+- Premium top navigation.
+- Market ticker strip.
+- Interactive dashboard.
+- Beautiful chart workspaces.
+- Financial data tables.
+- Glass panels used selectively.
+- Refined gradients.
+- Subtle lighting.
+- Beautiful empty states.
+- Skeleton loading.
+- Professional error states.
+- Contextual tooltips.
+- Smooth transitions.
+- Well-designed forms.
+- Premium authentication screens.
+
+## 3.3 3D and interaction
+
+Use 3D visual elements selectively where they add real value.
+
+Avoid unnecessary 3D objects that obstruct content.
+
+Use restrained animations, subtle depth, and elegant transitions.
+
+Create a professional experience rather than a flashy gaming interface.
+
+Implement:
+- Hover feedback.
+- Click feedback.
+- Animated chart interactions.
+- Smooth navigation.
+- Expandable information.
+- Interactive financial visualizations.
+- Dashboard customization.
+- Command palette.
+- Keyboard shortcuts where appropriate.
+
+## 3.4 Responsiveness and accessibility
+
+Support:
+- Desktop.
+- Tablet.
+- Mobile.
+
+Ensure:
+- Keyboard accessibility.
+- Clear contrast.
+- Readable financial tables.
+- Responsive charts.
+- Accessible form labels.
+- Reduced-motion support.
+- Touch-friendly controls.
+
+Never sacrifice usability for visual effects.
+
+---
+
+# 4. COMPLETE PRODUCT ECOSYSTEM
+
+FINMIND AI consists of five major ecosystems and a shared financial intelligence foundation.
+
+## ECOSYSTEM A — FINMIND LEARN
+
+Create a complete financial education platform.
+
+### Financial Academy
+
+Build ten progressive learning levels:
+
+1. Money management, budgeting, and savings.
+2. Stock market fundamentals.
+3. NSE, BSE, NIFTY, SENSEX, and IPOs.
+4. Stocks, bonds, ETFs, and mutual funds.
+5. SIP, NAV, CAGR, and compounding.
+6. Financial statements.
+7. Fundamental analysis.
+8. Technical analysis.
+9. Portfolio management and diversification.
+10. Advanced risk management and macroeconomics.
+
+Each lesson must provide:
+
+- Concept explanation.
+- Simple explanation.
+- Detailed explanation.
+- Real-world examples.
+- Relevant diagrams.
+- Financial terminology.
+- Interactive demonstrations.
+- Practice exercises.
+- Quiz questions.
+- Learning progress.
+
+### AI Finance Tutor
+
+Provide three explanation modes:
+
+1. Simple.
+2. Detailed.
+3. Professional.
+
+The tutor should explain financial concepts step by step, adapt to the user's knowledge level, answer follow-up questions, and provide relevant examples.
+
+### Interactive financial playground
+
+Create working tools for:
+
+- Compound interest.
+- SIP.
+- Inflation.
+- Stock price movement.
+- Risk and return.
+- Diversification.
+- Bull and bear markets.
+
+All calculations must use validated formulas.
+
+### Learning analytics
+
+Track:
+- Lessons completed.
+- Quiz results.
+- Topics understood.
+- Topics needing revision.
+- Learning streaks.
+- Learning progress.
+- Personalized learning paths.
+
+Persist all relevant records.
+
+---
+
+## ECOSYSTEM B — FINMIND MARKETS
+
+Create a comprehensive financial market intelligence platform.
+
+### Global market overview
+
+Support the following instruments where verified data access exists.
+
+**India**
+- NIFTY 50.
+- SENSEX.
+- BANK NIFTY.
+
+**United States**
+- S&P 500.
+- NASDAQ.
+- Dow Jones.
+
+**Europe**
+- FTSE.
+- DAX.
+- CAC.
+
+**Asia**
+- Nikkei.
+- Hang Seng.
+
+**Other markets**
+- Gold.
+- Silver.
+- Crude oil.
+- Foreign exchange.
+- Supported digital assets.
+
+For every supported instrument display:
+
+- Current or latest available price.
+- Absolute change.
+- Percentage change.
+- Market status.
+- Currency.
+- Timestamp.
+- Data provider.
+- Live/delayed/historical/unavailable status.
+
+Never claim a price is live unless the source actually supplies live data with the relevant permissions.
+
+### Stock Explorer
+
+Build detailed company profiles.
+
+Include:
+
+- Company name.
+- Symbol.
+- Exchange.
+- Sector.
+- Industry.
+- Market capitalization.
+- Supported market price.
+- 52-week high and low.
+- Volume.
+- Revenue.
+- Net profit.
+- EPS.
+- P/E.
+- P/B.
+- ROE.
+- ROCE.
+- Debt-to-equity.
+- Dividend yield.
+- Cash flow.
+- Balance sheet.
+- Profit and loss statement.
+- Quarterly results.
+- Annual results.
+- Company overview.
+- Business model.
+- Competitors.
+- Announcements.
+- Historical performance.
+
+Show reporting periods and data sources.
+
+Never display unavailable metrics as fabricated zeros.
+
+### Advanced charting
+
+Implement:
+
+- Candlestick.
+- Line.
+- Area.
+- Volume.
+- Moving averages.
+- RSI.
+- MACD.
+- Bollinger Bands.
+- Average True Range.
+- Timeframe selection.
+- Instrument comparison.
+- Chart tooltips.
+- Drawing tools where practical.
+
+Use actual retrieved price history.
+
+### Stock Screener
+
+Implement filters for:
+
+- Market capitalization.
+- Price.
+- P/E.
+- EPS growth.
+- Revenue growth.
+- ROE.
+- ROCE.
+- Debt-to-equity.
+- Dividend yield.
+- RSI.
+- Moving averages.
+- Sector.
+- Industry.
+- Exchange.
+
+Allow saving and reusing filters.
+
+### Sector intelligence
+
+Create sector-specific analysis for:
+
+- Banking.
+- IT.
+- Automobile.
+- Pharmaceuticals.
+- Energy.
+- FMCG.
+- Infrastructure.
+- Real estate.
+- Metals.
+- Telecommunications.
+- Other supported industries.
+
+### Watchlists
+
+Users must be able to:
+
+- Create watchlists.
+- Rename watchlists.
+- Add instruments.
+- Remove instruments.
+- Reorder instruments.
+- View price movements.
+- View relevant company news.
+- Set alerts.
+
+All watchlist data must persist.
+
+---
+
+## ECOSYSTEM C — FINMIND WEALTH
+
+Build a personal financial intelligence and wealth management workspace.
+
+### Net worth dashboard
+
+Track:
+
+- Net worth.
+- Total assets.
+- Total liabilities.
+- Investment value.
+- Cash.
+- Savings rate.
+- Expenses.
+- Financial goals.
+
+### Portfolio management
+
+Support:
+
+- Equities.
+- Mutual funds.
+- ETFs.
+- Bonds.
+- Gold.
+- Cash.
+- Supported digital assets.
+
+Implement:
+
+- Portfolio creation.
+- Holdings.
+- Transactions.
+- Buy records.
+- Sell records.
+- Average purchase price.
+- Realized P&L.
+- Unrealized P&L.
+- Asset allocation.
+- Sector allocation.
+- Benchmark comparison.
+- Portfolio history.
+- Performance analytics.
+
+Use precise decimal financial calculations.
+
+Separate real user-entered or imported investment records from paper-trading records.
+
+### Mutual funds and SIP
+
+Provide:
+
+- Fund categories.
+- NAV.
+- Expense ratio.
+- AUM.
+- Benchmark.
+- Historical returns.
+- Risk metrics.
+- SIP tracking.
+- Fund comparisons.
+
+### Wealth planning
+
+Build:
+
+- Budgeting.
+- Expense tracking.
+- Emergency fund planning.
+- Savings goals.
+- Retirement planning.
+- Education planning.
+- Home planning.
+- Debt repayment.
+- Inflation-adjusted projections.
+
+### Risk analytics
+
+Analyze:
+
+- Volatility.
+- Maximum drawdown.
+- Concentration.
+- Sector exposure.
+- Asset allocation.
+- Correlation.
+- Benchmark comparison.
+- Scenario analysis.
+
+Explain formulas and assumptions.
+
+Do not create unexplained or arbitrary risk scores.
+
+---
+
+## ECOSYSTEM D — FINMIND INTELLIGENCE
+
+Build an AI-powered financial research environment.
+
+### AI Market Analyst
+
+Answer questions using retrieved, relevant market data and verified information.
+
+### AI Company Research
+
+Analyze:
+
+- Business model.
+- Revenue.
+- Profitability.
+- Cash flow.
+- Debt.
+- Valuation.
+- Competition.
+- Growth.
+- Risks.
+- Uncertainty.
+
+### Financial Document Intelligence
+
+Accept:
+
+- Annual reports.
+- Quarterly results.
+- Investor presentations.
+- Financial statements.
+- Mutual fund factsheets.
+
+Implement:
+
+- File upload.
+- Secure file storage.
+- Text extraction.
+- Document processing.
+- Metric extraction.
+- Financial statement analysis.
+- Period comparisons.
+- Document summarization.
+- Terminology explanation.
+- Page and section citations.
+
+AI answers must link to the actual uploaded document and relevant pages or sections where possible.
+
+### AI alerts
+
+Support:
+
+- Price alerts.
+- Volume alerts.
+- Company announcements.
+- Earnings events.
+- Portfolio concentration.
+- Financial goal alerts.
+- Economic events.
+
+Persist alert rules and notifications.
+
+Never claim an alert was triggered without an actual matching event.
+
+---
+
+## ECOSYSTEM E — FINMIND LAB
+
+Create an advanced investment practice environment.
+
+### Paper trading
+
+Support:
+
+- Virtual capital.
+- Simulated buy orders.
+- Simulated sell orders.
+- Virtual holdings.
+- Simulated P&L.
+- Order history.
+- Portfolio history.
+- Configurable transaction costs.
+
+All paper-trading features must be explicitly labelled simulated.
+
+Keep them completely separate from actual investment holdings.
+
+### Strategy backtesting
+
+Support:
+
+- Moving average crossover.
+- RSI strategies.
+- Periodic investing.
+- Benchmark comparison.
+- Asset allocation strategies.
+
+Include:
+
+- Backtest period.
+- Historical data source.
+- Transaction costs.
+- Strategy assumptions.
+- Return.
+- Drawdown.
+- Volatility.
+- Benchmark comparison.
+
+Avoid look-ahead bias and account for survivorship bias where applicable.
+
+### Investment journal
+
+Allow users to save:
+
+- Investment thesis.
+- Reasons for buying.
+- Reasons for selling.
+- Research.
+- Risks.
+- Lessons learned.
+- Review notes.
+
+Persist journal records.
+
+---
+
+# 5. DAILY UPDATED FINANCIAL NEWS ENGINE
+
+This is a signature feature of FINMIND AI.
+
+The application must function as a continuously maintained financial intelligence platform, not a static news website.
+
+## 5.1 News coverage
+
+Cover verified developments in:
+
+### Indian markets
+- NSE.
+- BSE.
+- NIFTY.
+- SENSEX.
+- BANK NIFTY.
+- IPOs.
+- Corporate earnings.
+- Mutual funds.
+- RBI.
+- SEBI.
+- Indian banking.
+- Indian economic developments.
+
+### International markets
+- S&P 500.
+- NASDAQ.
+- Dow Jones.
+- FTSE.
+- DAX.
+- CAC.
+- Nikkei.
+- Hang Seng.
+- International central banks.
+- Global economic releases.
+- International corporate earnings.
+
+### Sectors
+- Banking.
+- IT.
+- Artificial intelligence.
+- Automobile.
+- Pharmaceuticals.
+- Energy.
+- FMCG.
+- Infrastructure.
+- Real estate.
+- Metals.
+- Telecommunications.
+- Commodities.
+- Other supported sectors.
+
+## 5.2 News categories
+
+Create:
+
+1. Breaking Financial News.
+2. Today's Top Market News.
+3. Indian Market News.
+4. Global Market News.
+5. Company Announcements.
+6. Quarterly Results.
+7. IPO Updates.
+8. Mutual Fund News.
+9. RBI and SEBI Updates.
+10. Economic News.
+11. Banking and Finance.
+12. Technology and AI Stocks.
+13. Commodities and Currency.
+14. Investor Education.
+
+## 5.3 Every news article must contain
+
+- Headline.
+- Summary.
+- Original publisher.
+- Original article URL.
+- Publication timestamp.
+- Retrieval timestamp.
+- Last updated timestamp when available.
+- Related companies.
+- Related symbols.
+- Related sectors.
+- News category.
+- Source provenance.
+
+Distinguish publication time from retrieval time.
+
+Do not present an old article as breaking news.
+
+Use the original publisher's source link.
+
+Respect publisher licensing and permitted display or summarization rights.
+
+## 5.4 Daily market briefing
+
+Create automatically generated market briefings.
+
+**Before market opening**
+- Overnight global developments.
+- International market movements.
+- Relevant economic events.
+- Company earnings.
+- Important announcements.
+
+**During market hours**
+- Major supported index movements.
+- Sector developments.
+- Company announcements.
+- Verified unusual volume and price movements.
+- Important financial news.
+
+**After market closing**
+- NIFTY and SENSEX summaries.
+- Supported global index summaries.
+- Sector performance.
+- Gainers and losers where verified.
+- Important corporate announcements.
+- Market developments.
+- Events to watch next session.
+
+Generate briefings from retrieved evidence.
+
+Never invent market data or pretend a market session has occurred.
+
+## 5.5 News automation
+
+Implement:
+
+- Scheduled ingestion.
+- Provider-specific refresh intervals.
+- Source-specific rate limits.
+- Duplicate detection.
+- Article update detection.
+- Retry mechanisms.
+- Failed-source monitoring.
+- Freshness monitoring.
+- News categorization.
+- Related-entity extraction.
+- Source tracking.
+
+Use a reliable scheduler and background worker.
+
+Use WebSockets or suitable notification mechanisms for updates where justified.
+
+Do not continuously poll providers unnecessarily.
+
+## 5.6 Personalized news feed
+
+Users should be able to:
+
+- Follow stocks.
+- Follow companies.
+- Follow sectors.
+- Follow markets.
+- Follow financial topics.
+- Save articles.
+- Mark articles as read.
+- Filter by date.
+- Filter by category.
+- Receive relevant alerts.
+
+Persist these preferences.
+
+---
+
+# 6. COMPREHENSIVE FINANCIAL DATA INTELLIGENCE
+
+Create a centralized data ingestion, normalization, storage, and validation architecture.
+
+The objective is to support all relevant permitted financial datasets, not merely a handful of stock prices.
+
+## 6.1 Market datasets
+
+- Historical OHLCV.
+- Supported current quotes.
+- Delayed quotes.
+- Trading volume.
+- Market capitalization.
+- Corporate actions.
+- Exchange information.
+- Market holidays.
+- Sector indices.
+- Global indices.
+
+## 6.2 Company datasets
+
+- Company profiles.
+- Revenue.
+- Net income.
+- EPS.
+- Balance sheets.
+- Cash flow.
+- Profit and loss statements.
+- Assets.
+- Liabilities.
+- Debt.
+- Dividends.
+- Shareholding data where permitted.
+- Quarterly reports.
+- Annual reports.
+- Corporate announcements.
+
+## 6.3 Fundamental datasets
+
+- P/E.
+- P/B.
+- EPS.
+- ROE.
+- ROCE.
+- Debt-to-equity.
+- Dividend yield.
+- Revenue growth.
+- Profit growth.
+- Margins.
+- Cash flow.
+- Valuation metrics.
+
+## 6.4 Technical datasets
+
+- Moving averages.
+- RSI.
+- MACD.
+- Bollinger Bands.
+- Average True Range.
+- Volume indicators.
+- Historical volatility.
+- Trend information.
+
+## 6.5 Mutual fund datasets
+
+- NAV history.
+- AUM.
+- Expense ratios.
+- Fund categories.
+- Benchmarks.
+- Historical returns.
+- Holdings where available.
+- Risk metrics.
+- SIP information.
+
+## 6.6 Economic datasets
+
+- Inflation.
+- GDP.
+- Interest rates.
+- Unemployment.
+- Currency rates.
+- Central bank announcements.
+- Government economic releases.
+- Commodity prices.
+
+## 6.7 News datasets
+
+- Financial news.
+- Company announcements.
+- Earnings.
+- Regulatory updates.
+- Economic developments.
+- International financial news.
+
+## 6.8 User-owned datasets
+
+- Uploaded financial reports.
+- Portfolio records.
+- Transactions.
+- Budgets.
+- Expenses.
+- Financial goals.
+- Investment journal.
+- Learning progress.
+
+## 6.9 Data quality architecture
+
+Every dataset must maintain:
+
+- Dataset identity.
+- Provider.
+- Original source.
+- Instrument or entity.
+- Currency.
+- Units.
+- Retrieval timestamp.
+- Reporting period.
+- Frequency.
+- Refresh schedule.
+- License and permitted use.
+- Validation status.
+- Data quality status.
+
+Implement:
+
+- Schema validation.
+- Normalization.
+- Duplicate detection.
+- Missing-value handling.
+- Outlier detection.
+- Historical storage.
+- Freshness checks.
+- Quality reports.
+- Provider monitoring.
+- Retry and recovery.
+- Source attribution.
+
+Do not fill missing values with fabricated financial information.
+
+---
+
+# 7. HUMAN-LIKE FINMIND AI ASSISTANT
+
+Create a central AI assistant named FINMIND AI.
+
+It must communicate naturally, professionally, clearly, and intelligently, similar to a knowledgeable financial analyst assisting a client.
+
+It must always be transparent that it is an AI assistant.
+
+## 7.1 Conversational behavior
+
+Support:
+
+- Natural language questions.
+- Contextual follow-up questions.
+- Clear explanations.
+- Beginner-friendly explanations.
+- Professional research explanations.
+- Relevant examples.
+- Clarifying questions.
+- Multi-step reasoning with evidence.
+- Context-aware answers.
+- Honest uncertainty.
+
+Avoid:
+- Robotic repetitive answers.
+- Unnecessary long disclaimers.
+- Unsupported certainty.
+- Fake human identity.
+- Invented information.
+- Fake live-data access.
+
+## 7.2 Example interactions
+
+- What happened in the stock market today?
+- Give me today's five most important financial news stories.
+- Why did NIFTY move today?
+- Explain today's banking sector developments.
+- What did RBI announce?
+- Explain this company's quarterly results.
+- Compare two companies.
+- Explain P/E ratio in simple language.
+- What does this annual report mean?
+- What are the risks in my portfolio?
+- Explain my portfolio allocation.
+- What should I learn next?
+
+## 7.3 AI response quality
+
+For research questions, provide where appropriate:
+
+1. Direct answer.
+2. Important facts.
+3. Relevant numbers.
+4. Why it matters.
+5. Risks and uncertainties.
+6. Sources and timestamps.
+7. Beginner-friendly explanation.
+
+Do not force a fixed response template on every conversation.
+
+## 7.4 AI memory
+
+With appropriate consent, maintain relevant user context:
+
+- Preferred explanation level.
+- Followed companies.
+- Preferred sectors.
+- Saved research.
+- Learning progress.
+- Relevant previous conversation context.
+
+Keep user context private.
+
+Never claim to remember information that is not available.
+
+## 7.5 AI transparency and safety
+
+- Identify itself as an AI.
+- Never pretend to be human.
+- Never invent citations.
+- Never invent prices.
+- Never claim to have checked a source without retrieval.
+- Distinguish facts from interpretation.
+- Explain uncertainty.
+- Never guarantee returns.
+- Protect private user data.
+
+Use validated calculation services for numerical financial results rather than asking an LLM to perform critical calculations unaided.
+
+---
+
+# 8. AI ENGINE AND FINANCIAL RESEARCH ARCHITECTURE
+
+Implement a modular AI system with specialized capabilities:
+
+1. Financial Learning Tutor.
+2. Market Research Assistant.
+3. Company Research Assistant.
+4. Portfolio Explanation Assistant.
+5. Document Intelligence Assistant.
+6. Financial Planning Assistant.
+7. News Summarization Assistant.
+
+Use a configurable AI provider interface.
+
+Use retrieval-augmented generation where appropriate.
+
+Build:
+
+- Source retrieval.
+- Context assembly.
+- Financial knowledge retrieval.
+- Prompt and response validation.
+- Citation generation.
+- Numerical calculation integration.
+- Conversation management.
+- Error handling.
+- Evaluation tests.
+
+The AI engine must never fabricate a source or numerical financial result.
+
+If the runtime AI service is not configured, show a genuine unavailable status.
+
+Do not assume the Antigravity coding model automatically becomes the application's runtime AI model.
+
+---
+
+# 9. TECHNICAL STACK AND SYSTEM ARCHITECTURE
+
+Use a modular architecture.
+
+### Frontend
+- React.
+- TypeScript.
+- Vite.
+- Tailwind CSS.
+- Reusable components.
+- TradingView Lightweight Charts.
+- Recharts where suitable.
+
+### Backend
+- Rust.
+- Axum.
+- Tokio.
+- REST APIs.
+- WebSockets for appropriate real-time functionality.
+
+### Database
+- PostgreSQL.
+- SQL migrations.
+- Proper indexes.
+- Foreign keys.
+- Transaction integrity.
+- Decimal monetary types.
+
+### Caching
+- Redis when beneficial and available.
+
+### AI
+- Modular AI orchestration.
+- Retrieval-augmented generation.
+- Financial data retrieval.
+- Specialized agents.
+- Validated calculation engine.
+
+### ML
+- Python.
+- PyTorch where training is justified.
+- ONNX Runtime where appropriate.
+
+### API documentation
+- OpenAPI.
+
+### Testing
+- Rust unit and integration tests.
+- Vitest.
+- Playwright.
+- API contract tests.
+- Database migration tests.
+- Security tests.
+
+### Storage
+Use an appropriate secure storage abstraction for financial documents.
+
+### Architecture flow
+
+React frontend
+→ API client
+→ Rust/Axum backend
+→ Authentication and authorization
+→ Feature services
+→ PostgreSQL and optional Redis
+→ Market data providers
+→ News ingestion services
+→ AI orchestrator
+→ Financial calculation engine
+→ Background jobs
+→ WebSocket gateway
+→ Frontend updates.
+
+Inspect the existing project before making technology decisions.
+
+If an existing working stack is materially better to preserve, explain why and avoid unnecessary rewrites.
+
+---
+
+# 10. DATABASE ARCHITECTURE
+
+Design appropriate normalized tables and relationships.
+
+Required entities include:
+
+### Users and access
+- users
+- profiles
+- roles
+- preferences
+- sessions
+- consent_records
+
+### Learning
+- courses
+- lessons
+- quizzes
+- quiz_attempts
+- learning_progress
+
+### Markets
+- instruments
+- exchanges
+- quotes
+- historical_prices
+- companies
+- financial_metrics
+- financial_statements
+- corporate_actions
+- data_sources
+
+### Wealth
+- portfolios
+- holdings
+- transactions
+- watchlists
+- mutual_funds
+- fund_nav_history
+- budgets
+- expenses
+- financial_goals
+- liabilities
+- portfolio_snapshots
+- risk_metrics
+
+### AI and research
+- conversations
+- messages
+- research_reports
+- citations
+- ai_research_sources
+- user_ai_preferences
+
+### Documents
+- uploaded_documents
+- extracted_sections
+- document_processing_jobs
+
+### News
+- news_sources
+- news_articles
+- news_categories
+- news_entities
+- news_stock_symbols
+- news_summaries
+- news_user_preferences
+- saved_articles
+- read_articles
+- market_briefings
+- economic_events
+- earnings_events
+
+### Data quality
+- dataset_registry
+- dataset_versions
+- ingestion_jobs
+- ingestion_job_logs
+- data_quality_reports
+- provider_health
+- data_freshness_records
+
+### Lab
+- virtual_accounts
+- simulated_orders
+- simulated_trades
+- strategy_backtests
+- investment_journal
+
+### Notifications and auditing
+- alert_rules
+- notifications
+- audit_logs
+
+Adapt the schema as necessary.
+
+Mandatory database rules:
+
+- Use decimal types for financial values.
+- Use explicit currency codes.
+- Use UTC timestamps.
+- Preserve transaction history.
+- Implement foreign keys.
+- Implement proper indexes.
+- Enforce user-level access control.
+- Keep simulated records separate.
+- Use database migrations.
+- Never store plaintext passwords.
+- Protect sensitive financial records.
+
+---
+
+# 11. EXTERNAL DATA PROVIDERS AND INTEGRATIONS
+
+Create provider-independent adapters.
+
+Before using a provider, investigate:
+
+1. Documentation.
+2. Free-tier availability.
+3. API limits.
+4. Commercial usage rights.
+5. Redistribution rights.
+6. Geographic limitations.
+7. Historical data access.
+8. Refresh frequency.
+9. Source reliability.
+10. Required credentials.
+
+For India, investigate permitted sources including:
+
+- NSE.
+- BSE.
+- SEBI.
+- AMFI.
+- RBI.
+- Company filings and disclosures.
+
+Do not assume these organizations offer unrestricted free APIs.
+
+Use reputable, licensed, and permitted sources.
+
+If an integration requires a paid plan, ask for approval before making it a dependency.
+
+If a free source cannot provide a particular dataset, do not fabricate the missing data.
+
+Build a provider adapter so another provider can be integrated later without redesigning the application.
+
+---
+
+# 12. SECURITY, PRIVACY, AND FINANCIAL SAFETY
+
+Implement:
+
+- Secure password hashing.
+- Authentication.
+- Authorization.
+- Session protection.
+- Input validation.
+- SQL injection protection.
+- XSS protection.
+- CSRF protection where appropriate.
+- Rate limiting.
+- Secure environment configuration.
+- Audit logging.
+- Cross-user data isolation.
+- Secure file upload.
+- File type validation.
+- File size restrictions.
+- Backup.
+- Recovery.
+- Monitoring.
+
+Never expose secrets in frontend code or Git.
+
+Create a safe `.env.example`.
+
+Financial safety:
+
+- No guaranteed-return claims.
+- No fabricated performance.
+- No unauthorized brokerage connections.
+- No autonomous real-money trading.
+- No misleading personalized financial advice.
+- Clearly distinguish educational information, research, and regulated advice.
+- Evaluate relevant Indian regulatory requirements before offering regulated services.
+
+---
+
+# 13. OFFICIAL SEVEN-PHASE DEVELOPMENT ROADMAP
+
+Follow this roadmap in order.
+
+Do not skip phases.
+
+Do not mark a phase complete until its acceptance tests pass.
+
+## PHASE 1 — PREMIUM PRODUCT FOUNDATION
+
+Features:
+
+- Login and onboarding.
+- Learn Mode and Pro Mode.
+- Sidebar and design system.
+- Financial Command Center.
+- Market overview.
+- Responsive layout.
+
+Deliverable:
+
+A polished, navigable application with real authentication, backend connectivity, persistent user preferences, and a premium interface.
+
+Also establish:
+- Database foundation.
+- API architecture.
+- Error handling.
+- Application configuration.
+- Integration health framework.
+- News and data architecture.
+
+## PHASE 2 — MARKET INTELLIGENCE
+
+Features:
+
+- Market data integration.
+- Global indices.
+- Stock explorer.
+- Historical charts.
+- Watchlists.
+- News and economic calendar.
+
+Also implement:
+- Daily financial news ingestion.
+- Indian and global news.
+- Daily market briefing.
+- News categorization.
+- Duplicate detection.
+- Source attribution.
+- Data freshness monitoring.
+- Provider health monitoring.
+
+Deliverable:
+
+A working market tracking and daily financial intelligence platform.
+
+## PHASE 3 — PORTFOLIO AND WEALTH
+
+Features:
+
+- Portfolio creation.
+- Transaction tracking.
+- Mutual funds and SIP.
+- Financial calculators.
+- Wealth planning.
+- Risk analytics.
+
+Deliverable:
+
+A personal financial intelligence platform with accurate and persistent financial records.
+
+## PHASE 4 — FINANCIAL LEARNING ECOSYSTEM
+
+Features:
+
+- Financial Academy.
+- Interactive lessons.
+- AI Tutor.
+- Quizzes.
+- Learning analytics.
+- Personalized learning paths.
+
+Deliverable:
+
+A complete beginner-to-advanced education platform.
+
+## PHASE 5 — AI RESEARCH INTELLIGENCE
+
+Features:
+
+- AI company research.
+- Financial document analysis.
+- Source-grounded answers.
+- News summarization.
+- AI alerts.
+
+Also implement:
+- Conversational context.
+- AI citations.
+- Research source tracking.
+- Natural-language follow-up questions.
+- AI evaluation.
+
+Deliverable:
+
+A trustworthy financial research assistant.
+
+## PHASE 6 — PROFESSIONAL INTELLIGENCE TERMINAL
+
+Features:
+
+- Advanced screeners.
+- Technical analysis.
+- Fundamental analysis.
+- Strategy backtesting.
+- Paper trading.
+- Investment journal.
+
+Deliverable:
+
+An advanced financial analytics workspace.
+
+## PHASE 7 — PRODUCTION READINESS
+
+Features:
+
+- Security testing.
+- Data-quality monitoring.
+- Performance testing.
+- Audit and observability.
+- Backup and disaster recovery.
+- Deployment and documentation.
+
+Deliverable:
+
+A production-oriented platform.
+
+---
+
+# 14. COMPLETE APPLICATION ROUTES
+
+Create these routes as their corresponding phases are implemented.
+
+### Main
+- Landing page.
+- Login.
+- Registration.
+- Onboarding.
+- Main dashboard.
+
+### Learn
+- Learn dashboard.
+- Financial Academy.
+- Learning levels.
+- Lesson detail.
+- Interactive playground.
+- AI Tutor.
+- Learning analytics.
+
+### Markets
+- Market overview.
+- Daily Market News.
+- Breaking News.
+- Indian Market News.
+- Global Market News.
+- Sector News.
+- Company News.
+- Stock Explorer.
+- Stock details.
+- Advanced chart workspace.
+- Stock Screener.
+- Watchlists.
+- Economic calendar.
+- Earnings calendar.
+- Daily Market Briefing.
+- Market Intelligence Center.
+
+### Wealth
+- Wealth dashboard.
+- Portfolio.
+- Portfolio details.
+- Transactions.
+- Mutual funds.
+- SIP planner.
+- Budget.
+- Expenses.
+- Financial goals.
+- Risk analytics.
+
+### Intelligence
+- AI Research workspace.
+- AI Company Research.
+- Document Intelligence.
+- Uploaded documents.
+- Alerts.
+- Notifications.
+
+### Lab
+- Paper trading.
+- Virtual portfolio.
+- Order history.
+- Strategy backtesting.
+- Investment journal.
+
+### Settings
+- User profile.
+- Account settings.
+- Privacy.
+- Security.
+- Preferences.
+- Data-source status.
+- Data Health Center.
+
+Do not generate disconnected placeholder routes.
+
+---
+
+# 15. REQUIRED PROJECT STRUCTURE
+
+Use a clean and modular project structure.
+
+FINMIND-AI/
+|
+|-- frontend/
+|   |-- src/
+|       |-- app/
+|       |-- components/
+|       |-- layouts/
+|       |-- pages/
+|       |-- features/
+|       |-- hooks/
+|       |-- services/
+|       |-- api/
+|       |-- charts/
+|       |-- styles/
+|       |-- types/
+|       |-- utils/
+|       |-- routes/
+|       |-- assets/
+|       |-- tests/
+|
+|-- backend/
+|   |-- src/
+|       |-- auth/
+|       |-- users/
+|       |-- learning/
+|       |-- markets/
+|       |-- portfolios/
+|       |-- wealth/
+|       |-- research/
+|       |-- documents/
+|       |-- news/
+|       |-- alerts/
+|       |-- paper_trading/
+|       |-- backtesting/
+|       |-- ai/
+|       |-- middleware/
+|       |-- database/
+|       |-- config/
+|       |-- errors/
+|       |-- tests/
+|
+|-- database/
+|   |-- migrations/
+|   |-- seeds/
+|
+|-- ai-engine/
+|   |-- agents/
+|   |-- retrieval/
+|   |-- calculations/
+|   |-- evaluation/
+|
+|-- docs/
+|   |-- architecture/
+|   |-- api/
+|   |-- security/
+|   |-- development/
+|   |-- deployment/
+|
+|-- scripts/
+|-- .env.example
+|-- .gitignore
+|-- README.md
+
+Modify this where technically justified.
+
+Keep files focused, modular, reusable, and maintainable.
+
+---
+
+# 16. WINDOWS DEVELOPMENT ENVIRONMENT
+
+I am developing on Windows with Antigravity.
+
+My hardware:
+
+- 16 GB RAM.
+- NVIDIA RTX GPU.
+- Intel Core i5-12450HX.
+- SSD storage.
+
+Requirements:
+
+- Windows-compatible commands.
+- Prefer PowerShell.
+- No Docker requirement.
+- Avoid unnecessarily heavy local models.
+- Keep resource usage reasonable.
+- Document software versions.
+- Document installation steps.
+- Provide database setup instructions.
+- Provide migration commands.
+- Provide backend startup commands.
+- Provide frontend startup commands.
+- Provide troubleshooting instructions.
+
+Check whether a required service is installed and running before assuming it is available.
+
+Do not overwrite existing working configurations.
+
+Do not expose secrets.
+
+---
+
+# 17. ELIMINATE ALL FUNCTIONAL GAPS — COMPLETE WORKFLOW VERIFICATION
+
+This is one of the most important requirements.
+
+Build a complete feature traceability and verification system.
+
+For every feature, identify:
+
+1. Frontend screen.
+2. UI components.
+3. User action.
+4. API endpoint.
+5. Request validation.
+6. Backend handler.
+7. Business service.
+8. Database operation or external integration.
+9. Response format.
+10. Frontend state update.
+11. Error handling.
+12. Automated test.
+13. Manual verification.
+
+Maintain a feature matrix.
+
+Every feature must have one of these statuses:
+
+- Not started.
+- In progress.
+- Implemented.
+- Integration pending.
+- Testing.
+- Verified.
+- Blocked.
+
+Do not label an unverified feature as completed.
+
+## Critical workflow tests
+
+Verify these end-to-end workflows:
+
+### Authentication
+Register → Verify where supported → Login → Access protected dashboard → Logout → Confirm session protection.
+
+### Watchlist
+Search instrument → Open details → Add to watchlist → Save in database → Refresh application → Confirm persistence → Remove instrument.
+
+### Daily news
+Collect articles → Validate source → Detect duplicates → Store → Display → Open original article → Save article → Retrieve saved article later.
+
+### AI research
+Ask question → Retrieve relevant data → Generate answer → Validate citations → Display answer → Preserve conversation context where consented.
+
+### Portfolio
+Create portfolio → Add transaction → Update holdings → Calculate P&L → Refresh → Verify persistence and calculations.
+
+### Document analysis
+Upload document → Validate file → Store securely → Extract content → Analyze → Return cited answer → Display relevant page references.
+
+### Paper trading
+Create virtual account → Place simulated order → Validate order → Update simulated holdings → Calculate simulated P&L → Verify order history.
+
+### Alerts
+Create alert → Store rule → Monitor verified data → Detect matching condition → Generate notification → Mark notification read.
+
+### Learning
+Open lesson → Complete lesson → Take quiz → Save result → Update progress → Recommend next lesson.
+
+Do not consider these workflows complete until they have actually been tested.
+
+---
+
+# 18. QUALITY ASSURANCE AND TESTING
+
+Implement automated and manual testing.
+
+### Frontend
+- Component tests.
+- Form validation tests.
+- Route tests.
+- Interaction tests.
+- Responsive tests.
+- Accessibility checks.
+
+### Backend
+- Unit tests.
+- API integration tests.
+- Authorization tests.
+- Database tests.
+- Financial calculation tests.
+- Error handling tests.
+
+### Integration
+- Frontend/backend connectivity.
+- Backend/database connectivity.
+- External provider connectivity.
+- Background job execution.
+- WebSocket behavior where implemented.
+- AI service availability.
+
+### Financial correctness
+Test:
+- Decimal arithmetic.
+- Average cost.
+- Realized P&L.
+- Unrealized P&L.
+- SIP calculations.
+- Compound interest.
+- Portfolio allocation.
+- Returns.
+- Risk calculations.
+- Currency conversions where supported.
+
+### News correctness
+Test:
+- Source attribution.
+- Publication timestamps.
+- Retrieval timestamps.
+- Duplicate detection.
+- Freshness.
+- Failed source recovery.
+- Article links.
+- News category assignment.
+
+### Security
+Test:
+- Authentication.
+- Authorization.
+- Cross-user isolation.
+- File upload restrictions.
+- Input validation.
+- Secret exposure.
+- Rate limiting.
+- Session handling.
+
+Fix critical and high-priority defects before proceeding.
+
+---
+
+# 19. DEVELOPMENT EXECUTION RULES FOR ANTIGRAVITY
+
+Act as the senior engineering lead throughout the project.
+
+## Before coding
+
+1. Inspect the entire existing workspace.
+2. Identify existing project structure.
+3. Inspect package and dependency versions.
+4. Identify existing frontend and backend.
+5. Identify existing database setup.
+6. Identify available integrations.
+7. Identify broken functionality.
+8. Identify missing requirements.
+9. Preserve existing working code.
+10. Produce a clear implementation plan.
+
+Do not immediately overwrite or recreate the project.
+
+## While coding
+
+- Build complete vertical features.
+- Connect frontend and backend.
+- Use reusable components.
+- Implement proper validation.
+- Implement real database operations.
+- Handle errors.
+- Add tests.
+- Update documentation.
+- Maintain the feature matrix.
+
+Do not generate thousands of lines of unverified code in one attempt.
+
+Do not create all pages as placeholders.
+
+## After coding
+
+1. Run formatting.
+2. Run linting.
+3. Run type checks.
+4. Build frontend.
+5. Compile backend.
+6. Run database migrations.
+7. Run tests.
+8. Start required services.
+9. Test actual workflows.
+10. Fix discovered defects.
+11. Verify the integration.
+12. Update the project checklist.
+
+## End of each phase
+
+Provide:
+
+- Completed functionality.
+- Incomplete functionality.
+- Files created.
+- Files modified.
+- APIs implemented.
+- Database migrations.
+- Integrations verified.
+- Tests executed.
+- Test results.
+- Known limitations.
+- Blocked items.
+- Exact Windows commands.
+- Next-phase prerequisites.
+
+Never move to the next phase solely because the UI has been generated.
+
+---
+
+# 20. FINAL PRODUCTION ACCEPTANCE CRITERIA
+
+FINMIND AI must not be called production-ready until the following have been verified:
+
+### Product
+- The application is cohesive.
+- Navigation works.
+- All implemented features work.
+- The interface is professional.
+- Desktop and mobile layouts are tested.
+
+### Backend
+- APIs work.
+- Authentication works.
+- Authorization works.
+- Database persistence works.
+- Error handling works.
+- No critical integration gaps remain.
+
+### Market intelligence
+- Supported market data is retrieved correctly.
+- Source and timestamps are visible.
+- Daily news ingestion works.
+- News links are genuine.
+- Duplicate news is handled.
+- Data freshness is monitored.
+- Failed providers are reported.
+
+### Wealth
+- Transactions persist.
+- Portfolio calculations reconcile.
+- Financial records are protected.
+- Risk calculations are documented.
+
+### AI
+- Answers use retrieved information.
+- Citations are genuine.
+- Missing information is handled honestly.
+- Conversations work.
+- AI does not invent financial data.
+
+### Documents
+- Secure uploads work.
+- Extraction works.
+- Relevant references are provided.
+- User documents remain private.
+
+### Lab
+- Paper trading is clearly simulated.
+- Backtests use historical data.
+- Assumptions and costs are documented.
+- Simulated and real records remain separate.
+
+### Operations
+- Security tests pass.
+- Data quality is monitored.
+- Performance is acceptable.
+- Logs and observability exist.
+- Backup and recovery are documented.
+- Deployment instructions exist.
+
+Do not claim absolute bug-free or vulnerability-free operation. Report the actual testing scope and remaining risks.
+
+---
+
+# 21. FIRST EXECUTION — START PHASE 1
+
+Now begin the project.
+
+Do not start all seven phases at once.
+
+### Step 1 — Inspect
+
+Inspect my existing project workspace.
+
+Understand the current architecture, dependencies, files, existing code, configurations, and installed services.
+
+Preserve all functioning work.
+
+### Step 2 — Architecture
+
+Produce:
+- Architecture overview.
+- Folder structure.
+- Database design.
+- Backend module design.
+- API plan.
+- Frontend route plan.
+- Integration plan.
+- Security plan.
+- Phase 1 acceptance checklist.
+
+### Step 3 — Foundation
+
+Implement:
+- Backend foundation.
+- PostgreSQL connectivity.
+- Database migrations.
+- Authentication.
+- Authorization.
+- API validation.
+- Logging.
+- Error handling.
+- Environment configuration.
+
+### Step 4 — Premium frontend
+
+Implement:
+- Design system.
+- Authentication screens.
+- Sidebar.
+- Top navigation.
+- Responsive layout.
+- Learn Mode.
+- Pro Mode.
+- Command Center.
+
+### Step 5 — Real integration
+
+Connect the Command Center to the actual backend.
+
+Implement genuine user-specific data retrieval.
+
+For market information, use verified configured sources only.
+
+For unavailable data, display honest empty or unavailable states.
+
+### Step 6 — Verify
+
+Test:
+- Registration.
+- Login.
+- Logout.
+- Protected routes.
+- Mode switching.
+- Dashboard loading.
+- Database persistence.
+- Responsive navigation.
+- Error handling.
+
+### Step 7 — Report
+
+Provide the exact implementation status and remaining tasks.
+
+Do not start Phase 2 until Phase 1 passes its acceptance checklist.
+
+---
+
+# FINAL INSTRUCTION
+
+Build FINMIND AI as a premium financial intelligence ecosystem that real people can trust and use.
+
+I want:
+
+- Exceptional visual design.
+- Professional interactive experiences.
+- Genuine backend connectivity.
+- Comprehensive financial datasets where permitted.
+- Automatically updated financial news.
+- Reliable Indian and global market intelligence.
+- Human-like conversational AI.
+- Accurate financial calculations.
+- Secure personal financial records.
+- Complete workflows.
+- Clear and honest data sources.
+- Excellent performance.
+- Strong engineering architecture.
+- Thorough testing.
+- Maintainable code.
+- Production-oriented documentation.
+
+The application must feel like one intelligent ecosystem, not several unrelated tools combined into a website.
+
+**Never prioritize screenshots over actual functionality.**
+
+**Never prioritize the number of pages over feature completeness.**
+
+**Never prioritize speed over financial correctness and security.**
+
+**Never claim an integration works until it has been verified.**
+
+**Never leave unfinished workflows, dead buttons, disconnected APIs, broken routes, or unhandled errors knowingly unresolved.**
+
+Build, connect, test, verify, document, and improve every phase.
+
+Make FINMIND AI a product that clients admire not only because it looks beautiful, but because it genuinely works.
+
+START BY INSPECTING MY EXISTING PROJECT AND BEGIN PHASE 1.
